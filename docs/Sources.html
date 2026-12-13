@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Plan Bee · Local sources</title>
+<link rel="icon" href="../harness/ui/assets/mark.svg" type="image/svg+xml">
+<style>
+@font-face{font-family:"Source Sans";src:url("../harness/ui/assets/source-sans-3-latin-wght-normal.woff2") format("woff2");font-weight:200 900;font-display:swap}
+@font-face{font-family:"Source Serif";src:url("../harness/ui/assets/source-serif-4-latin-wght-normal.woff2") format("woff2");font-weight:200 900;font-display:swap}
+:root{
+  color-scheme:light;
+  --bg:#f6f5f1;--surface:#ffffff;--border-subtle:#e5e2d9;
+  --ink:#191c1b;--text:#2e3230;--muted:#5f6460;
+  --accent:#1d5948;--accent-strong:#144336;--accent-tint:#e6f0ec;--accent-border:#bfd6cd;
+  --sans:"Source Sans","Segoe UI",system-ui,sans-serif;--serif:"Source Serif",Georgia,serif;
+}
+@media(prefers-color-scheme:dark){
+  :root{
+    color-scheme:dark;
+    --bg:#131516;--surface:#1b1e1f;--border-subtle:#292e30;
+    --ink:#f3f2ee;--text:#dadad4;--muted:#9a9f9b;
+    --accent:#82c7ac;--accent-strong:#a2d9c2;--accent-tint:rgba(130,199,172,.13);--accent-border:rgba(130,199,172,.28);
+  }
+}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--text);max-width:740px;font:16.5px/1.58 var(--sans);margin:0 auto;padding:36px 20px 64px;-webkit-font-smoothing:antialiased}
+.back{display:inline-flex;align-items:center;gap:6px;padding:6px 13px;border-radius:99px;background:var(--surface);border:1px solid var(--border-subtle);color:var(--accent);font-size:14.5px;font-weight:600;text-decoration:none;margin-bottom:20px}
+.back:hover{background:var(--accent-tint);border-color:var(--accent-border)}
+h1,h2{font-family:var(--serif);font-optical-sizing:auto;font-weight:570;line-height:1.2;color:var(--ink)}
+h1{font-size:clamp(32px,5vw,42px);letter-spacing:-.035em;margin:0 0 10px}
+h2{font-size:21px;letter-spacing:-.02em;margin:0 0 10px}
+.lead{color:var(--muted);font-size:17px;margin:0 0 24px}
+section{background:var(--surface);border:1px solid var(--border-subtle);border-radius:16px;padding:18px 22px;margin-top:14px}
+a{color:var(--accent);text-underline-offset:3px;text-decoration-thickness:1px}
+a:hover{color:var(--accent-strong)}
+p{margin:0}
+ul{margin:0;padding-left:1.3em}
+li{margin:.45em 0}
+li:first-child{margin-top:0}
+li:last-child{margin-bottom:0}
+</style>
+</head>
+<body>
+<a class="back" href="../START-HERE.html">← Start here</a>
+<h1>Local sources (Bellevue, WA example)</h1>
+<p class="lead">Replace these links with your own city, county, utility, and hospital sources when customizing Plan Bee for your area. The links below require an internet connection — use the saved copies on this drive during an outage.</p>
+
+<section>
+  <h2>Before a storm</h2>
+  <p><a href="https://bellevuewa.gov/city-government/departments/fire/emergency-management/alerts-and-notifications">Sign up for Bellevue and King County alerts</a>. Choose your locations and enable emergency and severe weather notifications.</p>
+</section>
+
+<section>
+  <h2>Contact sheet</h2>
+  <ul>
+    <li><a href="https://www.norcom.org/about-us/911-faq/">NORCOM emergency dispatch and text to 911</a></li>
+    <li><a href="https://www.wapc.org/helpline/">Washington Poison Center</a></li>
+    <li><a href="https://bellevuewa.gov/city-government/departments/utilities/manage-your-utility-services/water/water_resiliency/water-leaks">Bellevue Utilities</a></li>
+    <li>Puget Sound Energy · <a href="https://www.pse.com/contactpse">Outages</a> and <a href="https://www.pse.com/outage/report-gas-emergency">gas emergencies</a></li>
+    <li>Emergency rooms · <a href="https://www.overlakehospital.org/locations/emergency-room">Overlake Medical Center</a> and <a href="https://www.swedish.org/locations/issaquah-campus/emergency-room">Swedish Issaquah</a></li>
+    <li><a href="https://www.weather.gov/nwr/stations?State=WA">NOAA Weather Radio</a> and <a href="https://mil.wa.gov/asset/6144f3d5d107b#page=2">Washington emergency radio stations</a>.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Maps and plans</h2>
+  <ul>
+    <li>City of Bellevue · <a href="https://bellevuewa.gov/city-government/departments/ITD/maps-gis/pdf-maps">street maps</a>, <a href="https://bellevuewa.gov/gisdownload/PDF/Transportation/SnowRoute_11x17.pdf">snowplow priorities</a> and <a href="https://bellevuewa.gov/sites/default/files/media/file/2026/cemp-2026.pdf">emergency management plan</a>.</li>
+    <li>Interactive maps and facilities · © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> (ODbL), Protomaps and Mapterhorn. Facility locations are approximate; verify availability before traveling.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Kitchen guide</h2>
+  <p><a href="../library/local/Food-after-a-power-outage.pdf">Food after a power outage</a> is based on the <a href="https://www.foodsafety.gov/food-safety-charts/food-safety-during-power-outage">FoodSafety.gov temperature charts</a> and <a href="https://www.cdc.gov/food-safety/foods/keep-food-safe-after-emergency.html">CDC guidance for power outages</a>.</p>
+</section>
+
+<section>
+  <h2>Library</h2>
+  <p>Offline editions from <a href="https://www.kiwix.org/">Kiwix</a>, including Wikipedia by Wikimedia contributors under CC BY-SA. Source lists for curated references are in <code>manifests/</code>. Publications retain their authors’ original notices and dates. Historical material can be outdated.</p>
+</section>
+</body>
+</html>

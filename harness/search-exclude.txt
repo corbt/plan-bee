@@ -1,0 +1,4 @@
+# ZIM files the AI assistant should NOT search (substring of the file name, one per line).
+# They stay browsable in the library. Veterinary doses could be confused with human doses.
+wikivet
+wikivoyage

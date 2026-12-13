@@ -1,0 +1,1047 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.186941,
+          47.620967
+        ]
+      },
+      "properties": {
+        "type": "hospital",
+        "name": "Overlake Medical Center",
+        "address": "1035 116th Ave NE, Bellevue, WA 98004",
+        "source": "Overlake ER, Dec 2026",
+        "phone": "425-688-5100"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.021731,
+          47.535679
+        ]
+      },
+      "properties": {
+        "type": "hospital",
+        "name": "Swedish Issaquah",
+        "address": "751 NE Blakely Dr, Issaquah, WA 98029",
+        "source": "Swedish ER, Dec 2026",
+        "phone": "425-394-0610"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.192336,
+          47.61444
+        ]
+      },
+      "properties": {
+        "type": "townhall",
+        "name": "Bellevue City Hall",
+        "address": "Bellevue City Hall Plaza, Bellevue (approx., reverse-geocoded)",
+        "source": "OpenStreetMap, Nov 2026. Verify before travel."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.198227,
+          47.61431
+        ]
+      },
+      "properties": {
+        "type": "pharmacy",
+        "name": "Walgreens",
+        "address": "Northeast 4th Street, Bellevue (approx., reverse-geocoded)",
+        "source": "OpenStreetMap, Nov 2026. Verify before travel."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.194266,
+          47.620016
+        ]
+      },
+      "properties": {
+        "type": "library",
+        "name": "Bellevue Library",
+        "address": "1111 110th Avenue Northeast, Bellevue",
+        "source": "OpenStreetMap, Nov 2026. Verify before travel."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.201757,
+          47.609525
+        ]
+      },
+      "properties": {
+        "type": "pharmacy",
+        "name": "CVS Pharmacy",
+        "address": "107 Bellevue Way Southeast, Bellevue",
+        "source": "OpenStreetMap, Nov 2026. Verify before travel."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.200839,
+          47.603116
+        ]
+      },
+      "properties": {
+        "type": "fire_station",
+        "name": "Bellevue Fire Station One",
+        "address": "766 Bellevue Way Southeast, Bellevue",
+        "source": "OpenStreetMap, Nov 2026. Verify before travel."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.181349,
+          47.60378
+        ]
+      },
+      "properties": {
+        "type": "fire_station",
+        "name": "Bellevue Fire Station #7",
+        "address": "11900 Southeast 8th Street, Bellevue",
+        "source": "OpenStreetMap, Nov 2026. Verify before travel."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.154351,
+          47.616741
+        ]
+      },
+      "properties": {
+        "type": "pharmacy",
+        "name": "Walgreens",
+        "address": "647 140th Avenue Northeast, Bellevue",
+        "source": "OpenStreetMap, Nov 2026. Verify before travel."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.239115,
+          47.615343
+        ]
+      },
+      "properties": {
+        "type": "townhall",
+        "name": "Medina City Hall",
+        "address": "501 Evergreen Point Road, Medina",
+        "source": "OpenStreetMap, Nov 2026. Verify before travel."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.14832,
+          47.596812
+        ]
+      },
+      "properties": {
+        "type": "pharmacy",
+        "name": "QFC Pharmacy",
+        "address": "1510 145th Place Southeast, Bellevue (approx., reverse-geocoded)",
+        "source": "OpenStreetMap, Nov 2026. Verify before travel."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.210475,
+          47.57737
+        ]
+      },
+      "properties": {
+        "type": "townhall",
+        "name": "Mercer Island City Hall",
+        "address": "9611 Southeast 36th Street, Mercer Island",
+        "source": "OpenStreetMap, Nov 2026. Verify before travel."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.234334,
+          47.586233
+        ]
+      },
+      "properties": {
+        "type": "pharmacy",
+        "name": "Walgreens",
+        "address": "Southeast 27th Street, Mercer Island (approx., reverse-geocoded)",
+        "source": "OpenStreetMap, Nov 2026. Verify before travel."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.131392,
+          47.617457
+        ]
+      },
+      "properties": {
+        "type": "urgent_care",
+        "name": "Indigo Urgent Care",
+        "address": "Northeast 8th Street, Bellevue (approx., reverse-geocoded)",
+        "source": "OpenStreetMap, Nov 2026. Verify before travel."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.149952,
+          47.5838
+        ]
+      },
+      "properties": {
+        "type": "library",
+        "name": "Bellevue College Library Media Center",
+        "address": "3000 Landerholm Circle Southeast, Bellevue (approx., reverse-geocoded)",
+        "source": "OpenStreetMap, Nov 2026. Verify before travel."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.233143,
+          47.582847
+        ]
+      },
+      "properties": {
+        "type": "fire_station",
+        "name": "Fire Headquarters - Station 91",
+        "address": "3030 78th Avenue Southeast, Mercer Island",
+        "source": "OpenStreetMap, Nov 2026. Verify before travel."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.130492,
+          47.619625
+        ]
+      },
+      "properties": {
+        "type": "library",
+        "name": "Library Connection @ Crossroads",
+        "address": "15600 Northeast 8th Street, Bellevue",
+        "source": "OpenStreetMap, Nov 2026. Verify before travel."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.169076,
+          47.575404
+        ]
+      },
+      "properties": {
+        "type": "urgent_care",
+        "name": "Summit Urgent Care",
+        "address": "Factoria Boulevard Southeast, Bellevue (approx., reverse-geocoded)",
+        "source": "OpenStreetMap, Nov 2026. Verify before travel."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.131412,
+          47.603552
+        ]
+      },
+      "properties": {
+        "type": "library",
+        "name": "Lake Hills Library",
+        "address": "15590 Lake Hills Boulevard, Bellevue",
+        "source": "OpenStreetMap, Nov 2026. Verify before travel."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.234309,
+          47.582623
+        ]
+      },
+      "properties": {
+        "type": "pharmacy",
+        "name": "Rite Aid",
+        "address": "3023 78th Avenue Southeast",
+        "source": "OpenStreetMap, Nov 2026. Verify before travel."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.127698,
+          47.619374
+        ]
+      },
+      "properties": {
+        "type": "community_centre",
+        "name": "Crossroads Community Center",
+        "address": "16000 Northeast 10th Street, Bellevue",
+        "source": "OpenStreetMap, Nov 2026. Verify before travel."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.142281,
+          47.585088
+        ]
+      },
+      "properties": {
+        "type": "fire_station",
+        "name": "Bellevue Fire Station #2",
+        "address": "2802 148th Avenue Southeast, Bellevue",
+        "source": "OpenStreetMap, Nov 2026. Verify before travel."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.125548,
+          47.617428
+        ]
+      },
+      "properties": {
+        "type": "fire_station",
+        "name": "Bellevue Fire Department Station 3",
+        "address": "16100 Northeast 8th Street, Bellevue",
+        "source": "OpenStreetMap, Nov 2026. Verify before travel."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.221176,
+          47.566949
+        ]
+      },
+      "properties": {
+        "type": "library",
+        "name": "Mercer Island Library",
+        "address": "4400 88th Avenue Southeast, Mercer Island",
+        "source": "OpenStreetMap, Nov 2026. Verify before travel."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.14059,
+          47.575633
+        ]
+      },
+      "properties": {
+        "type": "pharmacy",
+        "name": "Sea Mar Pharmacy",
+        "address": "Southeast 38th Street, Bellevue (approx., reverse-geocoded)",
+        "source": "OpenStreetMap, Nov 2026. Verify before travel."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.149065,
+          47.570511
+        ]
+      },
+      "properties": {
+        "type": "library",
+        "name": "Newport Way Library",
+        "address": "14250 Southeast Newport Way, Bellevue",
+        "source": "OpenStreetMap, Nov 2026. Verify before travel."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.136645,
+          47.576602
+        ]
+      },
+      "properties": {
+        "type": "pharmacy",
+        "name": "CVS",
+        "address": "Southeast 38th Street, Bellevue (approx., reverse-geocoded)",
+        "source": "OpenStreetMap, Nov 2026. Verify before travel."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.145988,
+          47.569048
+        ]
+      },
+      "properties": {
+        "type": "community_centre",
+        "name": "South Bellevue Community Center",
+        "address": "14509 SE Newport Way, Bellevue",
+        "source": "OpenStreetMap, Nov 2026. Verify before travel."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.163751,
+          47.543391
+        ]
+      },
+      "properties": {
+        "type": "urgent_care",
+        "name": "Overlake Clinics - Urgent Care",
+        "address": "13159 Newcastle Commons Drive, Newcastle",
+        "source": "OpenStreetMap, Nov 2026. Verify before travel."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.174565,
+          47.541348
+        ]
+      },
+      "properties": {
+        "type": "fire_station",
+        "name": "Station Nine",
+        "address": "12412 Southeast Newcastle Way, Bellevue",
+        "source": "OpenStreetMap, Nov 2026. Verify before travel."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.126475,
+          47.551892
+        ]
+      },
+      "properties": {
+        "type": "fire_station",
+        "name": "Bellevue Fire Station #8",
+        "address": "5701 Lakemont Boulevard Southeast, Bellevue",
+        "source": "City of Bellevue / OpenStreetMap. Verify before travel."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.167507,
+          47.538686
+        ]
+      },
+      "properties": {
+        "type": "pharmacy",
+        "name": "CVS Pharmacy",
+        "address": "6939 Coal Creek Parkway Southeast, Newcastle",
+        "source": "OpenStreetMap, Nov 2026. Verify before travel."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.168587,
+          47.538527
+        ]
+      },
+      "properties": {
+        "type": "townhall",
+        "name": "Newcastle City Hall",
+        "address": "12835 Newcastle Way, Newcastle",
+        "source": "OpenStreetMap, Nov 2026. Verify before travel."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.167319,
+          47.53771
+        ]
+      },
+      "properties": {
+        "type": "library",
+        "name": "KCLS Newcastle Library",
+        "address": "12901 Newcastle Way, Newcastle, WA 98056",
+        "source": "OpenStreetMap, Nov 2026. Verify before travel."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.286967,
+          47.559905
+        ]
+      },
+      "properties": {
+        "type": "library",
+        "name": "The Seattle Public Library - Columbia Branch",
+        "address": "4721 Rainier Avenue South, Seattle",
+        "source": "OpenStreetMap, Nov 2026. Verify before travel."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.276375,
+          47.548618
+        ]
+      },
+      "properties": {
+        "type": "fire_station",
+        "name": "Seattle City Fire Station Number 28",
+        "address": "5968 Rainier Avenue South, Seattle",
+        "source": "OpenStreetMap, Nov 2026. Verify before travel."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.056386,
+          47.591152
+        ]
+      },
+      "properties": {
+        "type": "fire_station",
+        "name": "Fire Station 81",
+        "address": "2030 212th Avenue Southeast, Sammamish",
+        "source": "OpenStreetMap, Nov 2026. Verify before travel."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.280107,
+          47.536921
+        ]
+      },
+      "properties": {
+        "type": "pharmacy",
+        "name": "Othello Station Pharmacy",
+        "address": "4219 South Othello Street, Seattle",
+        "source": "OpenStreetMap, Nov 2026. Verify before travel."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.269315,
+          47.522627
+        ]
+      },
+      "properties": {
+        "type": "pharmacy",
+        "name": "Rite Aid",
+        "address": "9000 Rainier Avenue South, Seattle (approx., reverse-geocoded)",
+        "source": "OpenStreetMap, Nov 2026. Verify before travel."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.036951,
+          47.600552
+        ]
+      },
+      "properties": {
+        "type": "library",
+        "name": "Sammamish Library",
+        "address": "825 228th Avenue Southeast, Sammamish",
+        "source": "OpenStreetMap, Nov 2026. Verify before travel."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.03672,
+          47.601383
+        ]
+      },
+      "properties": {
+        "type": "townhall",
+        "name": "Sammamish Commons",
+        "address": "801 228th Avenue Southeast, Sammamish",
+        "source": "OpenStreetMap, Nov 2026. Verify before travel."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.268356,
+          47.521191
+        ]
+      },
+      "properties": {
+        "type": "pharmacy",
+        "name": "Safeway",
+        "address": "South Fisher Place, Seattle (approx., reverse-geocoded)",
+        "source": "OpenStreetMap, Nov 2026. Verify before travel."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.033746,
+          47.614445
+        ]
+      },
+      "properties": {
+        "type": "pharmacy",
+        "name": "CVS Pharmacy",
+        "address": "526 228th Avenue Northeast",
+        "source": "OpenStreetMap, Nov 2026. Verify before travel."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.033726,
+          47.61459
+        ]
+      },
+      "properties": {
+        "type": "urgent_care",
+        "name": "Indigo Urgent Care",
+        "address": "530 228th Avenue Northeast",
+        "source": "OpenStreetMap, Nov 2026. Verify before travel."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.27052,
+          47.521355
+        ]
+      },
+      "properties": {
+        "type": "library",
+        "name": "The Seattle Public Library - Rainier Beach Branch",
+        "address": "9125 Rainier Avenue South, Seattle",
+        "source": "OpenStreetMap, Nov 2026. Verify before travel."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.060357,
+          47.546576
+        ]
+      },
+      "properties": {
+        "type": "pharmacy",
+        "name": "QFC Pharmacy",
+        "address": "1540 Northwest Gilman Boulevard, Issaquah (approx., reverse-geocoded)",
+        "source": "OpenStreetMap, Nov 2026. Verify before travel."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.032897,
+          47.582314
+        ]
+      },
+      "properties": {
+        "type": "pharmacy",
+        "name": "Rite Aid",
+        "address": "3066 Issaquah-Pine Lake Road Southeast, Sammamish",
+        "source": "OpenStreetMap, Nov 2026. Verify before travel."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.061507,
+          47.542639
+        ]
+      },
+      "properties": {
+        "type": "fire_station",
+        "name": "EFR Station 72",
+        "address": "1575 Northwest Maple Street, Issaquah",
+        "source": "OpenStreetMap, Nov 2026. Verify before travel."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.027891,
+          47.57836
+        ]
+      },
+      "properties": {
+        "type": "fire_station",
+        "name": "Eastside Fire & Rescue Station 83",
+        "address": "3425 Issaquah-Pine Lake Road Southeast, Sammamish",
+        "source": "OpenStreetMap, Nov 2026. Verify before travel."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.050332,
+          47.541601
+        ]
+      },
+      "properties": {
+        "type": "pharmacy",
+        "name": "CVS Pharmacy",
+        "address": "755 Northwest Gilman Boulevard, Issaquah",
+        "source": "OpenStreetMap, Nov 2026. Verify before travel."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.04829,
+          47.541688
+        ]
+      },
+      "properties": {
+        "type": "pharmacy",
+        "name": "Safeway",
+        "address": "735 Northwest Gilman Boulevard, Issaquah (approx., reverse-geocoded)",
+        "source": "OpenStreetMap, Nov 2026. Verify before travel."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.040746,
+          47.547988
+        ]
+      },
+      "properties": {
+        "type": "urgent_care",
+        "name": "Indigo Urgent Care",
+        "address": "East Lake Sammamish Parkway Southeast, Issaquah (approx., reverse-geocoded)",
+        "source": "OpenStreetMap, Nov 2026. Verify before travel."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.039011,
+          47.548476
+        ]
+      },
+      "properties": {
+        "type": "pharmacy",
+        "name": "Fred Meyer Pharmacy",
+        "address": "Southeast 62nd Street, Issaquah (approx., reverse-geocoded)",
+        "source": "OpenStreetMap, Nov 2026. Verify before travel."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.037294,
+          47.545298
+        ]
+      },
+      "properties": {
+        "type": "pharmacy",
+        "name": "Walgreens",
+        "address": "East Lake Sammamish Parkway Southeast, Issaquah (approx., reverse-geocoded)",
+        "source": "OpenStreetMap, Nov 2026. Verify before travel."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.238642,
+          47.491407
+        ]
+      },
+      "properties": {
+        "type": "fire_station",
+        "name": "Skyway Fire Station #22",
+        "address": "12417 76th Avenue South, Seattle",
+        "source": "OpenStreetMap, Nov 2026. Verify before travel."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.238673,
+          47.490521
+        ]
+      },
+      "properties": {
+        "type": "library",
+        "name": "Skyway Library",
+        "address": "12601 76th Avenue South, Seattle",
+        "source": "OpenStreetMap, Nov 2026. Verify before travel."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.043981,
+          47.532207
+        ]
+      },
+      "properties": {
+        "type": "fire_station",
+        "name": "Eastside Fire and Rescue Headquarters",
+        "address": "175 Newport Way Northwest, Issaquah",
+        "source": "OpenStreetMap, Nov 2026. Verify before travel."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.036973,
+          47.530405
+        ]
+      },
+      "properties": {
+        "type": "library",
+        "name": "Issaquah Library",
+        "address": "10 West Sunset Way, Issaquah",
+        "source": "OpenStreetMap, Nov 2026. Verify before travel."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.033286,
+          47.53035
+        ]
+      },
+      "properties": {
+        "type": "fire_station",
+        "name": "EFR Station 71",
+        "address": "2nd Avenue Northeast, Issaquah (approx., reverse-geocoded)",
+        "source": "OpenStreetMap, Nov 2026. Verify before travel."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.034935,
+          47.528681
+        ]
+      },
+      "properties": {
+        "type": "social_food_bank",
+        "name": "Issaquah Food & Clothing Bank",
+        "address": "179 1st Avenue Southeast, Issaquah",
+        "source": "OpenStreetMap, Nov 2026. Verify before travel."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.003173,
+          47.565828
+        ]
+      },
+      "properties": {
+        "type": "pharmacy",
+        "name": "QFC Pharmacy",
+        "address": "4570 Klahanie Drive Southeast, Issaquah (approx., reverse-geocoded)",
+        "source": "OpenStreetMap, Nov 2026. Verify before travel."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.019737,
+          47.541156
+        ]
+      },
+      "properties": {
+        "type": "pharmacy",
+        "name": "Safeway",
+        "address": "1451 Highlands Drive Northeast, Issaquah",
+        "source": "OpenStreetMap, Nov 2026. Verify before travel."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.013379,
+          47.544986
+        ]
+      },
+      "properties": {
+        "type": "fire_station",
+        "name": "Eastside Fire & Rescue Station 73",
+        "address": "1280 Northeast Park Drive, Issaquah",
+        "source": "OpenStreetMap, Nov 2026. Verify before travel."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -121.996637,
+          47.547957
+        ]
+      },
+      "properties": {
+        "type": "townhall",
+        "name": "Blakely Hall",
+        "address": "2550 Park Drive Northeast, Issaquah",
+        "source": "OpenStreetMap, Nov 2026. Verify before travel."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.063693,
+          47.482681
+        ]
+      },
+      "properties": {
+        "type": "fire_station",
+        "name": "Fire Station 78 - May Valley",
+        "address": "20720 Southeast May Valley Road, Issaquah",
+        "source": "OpenStreetMap, Nov 2026. Verify before travel."
+      }
+    }
+  ]
+}

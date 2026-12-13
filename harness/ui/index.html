@@ -1,0 +1,316 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f6f5f1">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#131415">
+  <title>Plan Bee · Offline guide</title>
+  <link rel="icon" href="./assets/mark.svg" type="image/svg+xml">
+  <link rel="preload" href="./assets/source-sans-3-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="./assets/source-serif-4-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <script>
+    (function(){
+      try {
+        var t = localStorage.getItem('planbee.theme.v1');
+        if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t;
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="./style.css">
+  <script defer src="./assets/markdown-it.min.js"></script>
+  <script defer src="./app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#primary">Skip to content</a>
+
+  <header id="mast">
+    <a class="brand" href="#chat" aria-label="Plan Bee home">
+      <img alt="" src="./assets/mark.svg" width="36" height="36">
+      <span class="brand-text">Plan Bee</span>
+    </a>
+
+    <nav aria-label="Main">
+      <a href="#chat" aria-current="page"><i data-icon="chat"></i><span>Chat</span></a>
+      <a href="#library" aria-keyshortcuts="Control+k Meta+k"><i data-icon="books"></i><span>Library</span><kbd aria-hidden="true">Ctrl K</kbd></a>
+      <a href="#maps"><i data-icon="map"></i><span>Maps</span></a>
+    </nav>
+
+    <div class="mast-actions">
+      <button type="button" class="icon-btn" id="theme-toggle" aria-label="Switch appearance" title="Switch appearance">
+        <i data-icon="moon"></i>
+      </button>
+      <button type="button" class="emergency" data-contact>
+        <i data-icon="phone"></i><span>Emergency</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="primary" tabindex="-1">
+    <section id="chat" aria-label="Chat">
+      <aside id="chat-rail" aria-label="Saved chats">
+        <div class="rail-head">
+          <button type="button" class="rail-new" id="rail-new"><i data-icon="plus"></i><span>New chat</span></button>
+          <button type="button" class="icon-btn" id="rail-close" aria-label="Hide chats sidebar" title="Hide sidebar"><i data-icon="sidebar"></i></button>
+        </div>
+        <div class="rail-search">
+          <i data-icon="search"></i>
+          <input id="chat-search" type="search" placeholder="Search saved chats…" aria-label="Search saved chats" maxlength="120" autocomplete="off">
+        </div>
+        <div class="rail-label" id="rail-section-label">Saved on this drive</div>
+        <div id="rail-list" role="list"></div>
+        <div class="rail-foot">
+          <span class="rail-foot-note"><i data-icon="lock"></i>Local drive</span>
+          <button type="button" class="text-button danger-link" id="rail-clear" hidden>Clear all</button>
+        </div>
+      </aside>
+      <div id="rail-backdrop" hidden></div>
+
+      <div id="chat-main">
+        <div class="chat-bar">
+          <button type="button" class="pill-btn" id="rail-toggle"><i data-icon="sidebar"></i><span>Chats</span><small id="chat-count" hidden></small></button>
+          <button type="button" class="pill-btn" id="new" hidden><i data-icon="plus"></i><span>New chat</span></button>
+        </div>
+
+        <div class="chat-head">
+          <div class="chat-head-inner">
+            <div class="chat-head-left">
+              <button type="button" class="icon-btn" id="head-rail-toggle" aria-label="Show saved chats" title="Saved chats"><i data-icon="sidebar"></i></button>
+              <h1 id="chat-title" title="Click to rename chat">Chat</h1>
+              <button type="button" class="icon-btn rename-btn" id="rename-chat" aria-label="Rename chat" title="Rename chat" hidden><i data-icon="edit"></i></button>
+            </div>
+            <div class="chat-head-actions">
+              <button type="button" class="pill-btn" id="head-new"><i data-icon="plus"></i><span>New chat</span></button>
+            </div>
+          </div>
+        </div>
+
+        <div id="chat-stage">
+          <div id="greeting">
+            <p class="status-pill" id="home-badge"><span class="status-dot" aria-hidden="true"></span><span>Offline &amp; ready · Bellevue</span></p>
+            <h1>How can I help?</h1>
+            <p class="greeting-sub">Ask about nearby places, emergency guides, or anything in your offline library.</p>
+          </div>
+
+          <div id="exchange" role="region" aria-label="Conversation" tabindex="0">
+            <div id="exchange-inner"></div>
+          </div>
+
+          <div id="composer-wrap">
+            <div id="composer">
+              <button type="button" id="jump" class="circle" hidden aria-label="Go to latest answer" title="Jump to bottom"><i data-icon="down"></i></button>
+              <div id="no-model" hidden>
+                <h2>Chat is unavailable on this computer.</h2>
+                <p>You can still search the <a href="#library">library</a> (including Wikipedia) and use <a href="#maps">maps</a>.</p>
+              </div>
+              <form id="ask">
+                <div id="context" hidden></div>
+                <textarea id="prompt" aria-label="Your question" placeholder="Ask a question…" rows="1" maxlength="4800" required></textarea>
+                <div class="composer-actions">
+                  <span class="privacy"><i data-icon="lock"></i>Private &amp; offline</span>
+                  <label id="model-picker" hidden>
+                    <select id="model" aria-label="Assistant model"></select>
+                    <i data-icon="chevronDown"></i>
+                  </label>
+                  <button type="submit" class="primary" id="send"><span>Ask</span><i data-icon="up"></i></button>
+                  <button type="button" class="primary stop-btn" id="stop" hidden><i data-icon="stop"></i><span>Stop</span></button>
+                </div>
+              </form>
+            </div>
+
+            <div id="examples">
+              <h2>Try asking</h2>
+              <div class="example-grid" id="example-grid">
+                <button data-example><i data-icon="snow"></i><span>The power’s back. Can I refreeze salmon that still has ice crystals?</span><i data-icon="rise"></i></button>
+                <button data-example><i data-icon="radio"></i><span>Cell service is down. Which FM stations should I try for local news?</span><i data-icon="rise"></i></button>
+                <button data-example><i data-icon="bucket"></i><span>The sewer is out and the toilets won’t flush. How do I set up a sanitary bathroom?</span><i data-icon="rise"></i></button>
+              </div>
+            </div>
+
+            <p id="caution">AI can make mistakes. Always verify important steps in the linked sources. <strong>In an emergency, call 911.</strong></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="library" class="page" aria-label="Library and search" hidden>
+      <div class="page-head">
+        <h1>Library</h1>
+        <p class="subtitle" id="catalog-info">Search guides, Wikipedia, offline collections, nearby places, and saved chats.</p>
+      </div>
+
+      <form class="search" id="find-form" role="search">
+        <i data-icon="search"></i>
+        <input id="find-input" type="search" placeholder="Search guides, Wikipedia, collections, places, or chats…" aria-label="Search the library" maxlength="150" autocomplete="off">
+        <button type="button" class="icon-btn search-clear" id="find-reset-input" aria-label="Clear search" title="Clear search" hidden><i data-icon="x"></i></button>
+        <button class="primary" type="submit">Search</button>
+      </form>
+
+      <div id="library-search-pane" hidden>
+        <div class="find-bar">
+          <div id="find-filters" role="group" aria-label="Filter search results">
+            <button type="button" data-scope="all" aria-pressed="true"><span>All</span><small class="tab-count" hidden></small></button>
+            <button type="button" data-scope="guides" aria-pressed="false"><span>Guides</span><small class="tab-count" hidden></small></button>
+            <button type="button" data-scope="wikipedia" aria-pressed="false"><span>Wikipedia</span><small class="tab-count" hidden></small></button>
+            <button type="button" data-scope="collections" aria-pressed="false"><span>Collections</span><small class="tab-count" hidden></small></button>
+            <button type="button" data-scope="places" aria-pressed="false"><span>Places</span><small class="tab-count" hidden></small></button>
+            <button type="button" data-scope="chats" aria-pressed="false"><span>Chats</span><small class="tab-count" hidden></small></button>
+          </div>
+          <button type="button" class="pill-btn" id="find-clear"><i data-icon="x"></i><span>Browse all</span></button>
+        </div>
+        <p id="find-status" role="status"></p>
+        <div id="find-results"></div>
+      </div>
+
+      <div id="library-browse-pane">
+        <div id="shortcuts" aria-label="Quick links">
+          <span class="shortcuts-label">Quick access</span>
+          <a href="/files/library/local/Emergency-contacts.pdf" target="_blank" rel="noopener"><i data-icon="phone"></i>Contacts</a>
+          <a href="/files/library/local/Food-after-a-power-outage.pdf" target="_blank" rel="noopener"><i data-icon="snow"></i>Food safety</a>
+          <a href="/files/library/nutrition/nutrient-calculator.html" target="_blank" rel="noopener"><i data-icon="external"></i>Nutrition calculator</a>
+          <a id="wiki-home" target="_blank" rel="noopener" hidden><i data-icon="globe"></i>Wikipedia</a>
+        </div>
+
+        <div class="catalog">
+          <div class="shelves">
+            <select id="filter" aria-label="Filter by topic"></select>
+            <div id="categories" aria-label="Topics"></div>
+          </div>
+          <div class="listing">
+            <div id="shelf-head"></div>
+            <div id="documents"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="maps" hidden>
+      <div class="map-head">
+        <div class="map-head-title">
+          <h1>Maps</h1>
+          <p>Offline map data · Road closures and shelter availability can change.</p>
+        </div>
+        <div class="map-actions">
+          <button type="button" class="pill-btn accent-pill" id="ask-place" hidden><i data-icon="chat"></i><span>Ask about pin</span></button>
+          <button type="button" class="pill-btn" id="paper"><i data-icon="printer"></i><span>Print maps</span></button>
+          <a class="icon-btn" id="wide-map" href="http://127.0.0.1:8081/" target="_blank" rel="noopener" aria-label="Open map in a new tab" title="Open map in new tab"><i data-icon="external"></i></a>
+        </div>
+      </div>
+      <div id="map-area">
+        <div class="map-message" id="map-message" hidden></div>
+        <iframe title="Interactive offline map" id="map-frame" hidden></iframe>
+      </div>
+    </section>
+  </main>
+
+  <dialog id="numbers" aria-labelledby="numbers-heading">
+    <div class="modal-head">
+      <div class="modal-title-group">
+        <span class="modal-eyebrow" id="numbers-eyebrow">Bellevue &amp; King County</span>
+        <h2 id="numbers-heading">Emergency contacts</h2>
+      </div>
+      <button type="button" class="icon-btn" data-close aria-label="Close"><i data-icon="x"></i></button>
+    </div>
+    <div class="modal-body" id="numbers-body">
+      <div class="call">
+        <b id="emergency-num">911</b>
+        <div>
+          <strong id="emergency-headline">Fire, medical emergency or immediate danger</strong>
+          <span id="emergency-note">Text-to-911 is available in King County if you cannot call.</span>
+        </div>
+      </div>
+
+      <dl class="directory" id="contact-directory">
+        <div>
+          <dt>Washington Poison Center</dt>
+          <dd><a class="phone-link" href="tel:18002221222">1-800-222-1222</a></dd>
+        </div>
+        <div>
+          <dt>Puget Sound Energy<small>Power outages and gas emergencies</small></dt>
+          <dd><a class="phone-link" href="tel:18882255773">1-888-225-5773</a></dd>
+        </div>
+        <div>
+          <dt>Bellevue Utilities<small>Water, flooding and sewer</small></dt>
+          <dd><a class="phone-link" href="tel:4254527840">425-452-7840</a></dd>
+        </div>
+        <div>
+          <dt>Police non-emergency</dt>
+          <dd><a class="phone-link" href="tel:4255775656">425-577-5656</a></dd>
+        </div>
+      </dl>
+
+      <h3 id="hospitals-heading">Emergency rooms</h3>
+      <dl class="directory" id="hospital-directory">
+        <div>
+          <dt>
+            <a data-location href="#maps/47.620967,-122.186941" aria-label="Overlake Medical Center on the map">Overlake Medical Center</a>
+            <small>1035 116th Ave NE, Bellevue</small>
+          </dt>
+          <dd><a class="phone-link" href="tel:4256885100">425-688-5100</a></dd>
+        </div>
+        <div>
+          <dt>
+            <a data-location href="#maps/47.535679,-122.021731" aria-label="Swedish Issaquah on the map">Swedish Issaquah</a>
+            <small>751 NE Blakely Dr, Issaquah</small>
+          </dt>
+          <dd><a class="phone-link" href="tel:4253940610">425-394-0610</a></dd>
+        </div>
+      </dl>
+
+      <h3 id="radio-heading">Emergency radio</h3>
+      <div class="radio-strip" id="radio-directory">
+        <div><strong>KIRO</strong><span>97.3 FM</span></div>
+        <div><strong>KNKX</strong><span>88.5 FM</span></div>
+        <div><strong>NOAA Weather</strong><span>162.550 MHz</span></div>
+      </div>
+
+      <a class="sheet-link" id="contact-sheet-link" href="/files/library/local/Emergency-contacts.pdf" target="_blank" rel="noopener">
+        <i data-icon="printer"></i>
+        <span>Printable contact sheet and radio stations</span>
+        <i data-icon="external"></i>
+      </a>
+    </div>
+  </dialog>
+
+  <dialog id="paper-maps" aria-labelledby="paper-heading">
+    <div class="modal-head">
+      <div class="modal-title-group">
+        <span class="modal-eyebrow">PDF maps</span>
+        <h2 id="paper-heading">Printable maps</h2>
+      </div>
+      <button type="button" class="icon-btn" data-close aria-label="Close"><i data-icon="x"></i></button>
+    </div>
+    <div class="modal-body" id="paper-list"></div>
+  </dialog>
+
+  <dialog id="clear-chats-dialog" aria-labelledby="clear-chats-title">
+    <div class="modal-head">
+      <h2 id="clear-chats-title">Clear all saved chats?</h2>
+      <button type="button" class="icon-btn" data-close aria-label="Close"><i data-icon="x"></i></button>
+    </div>
+    <div class="modal-body">
+      <p class="dialog-copy">This permanently deletes every saved conversation from this drive.</p>
+      <div class="dialog-buttons">
+        <button type="button" data-close class="pill-btn">Cancel</button>
+        <button type="button" id="confirm-clear-chats" class="primary danger-btn">Delete all</button>
+      </div>
+    </div>
+  </dialog>
+
+  <dialog id="reset" aria-labelledby="reset-title">
+    <div class="modal-head">
+      <h2 id="reset-title">Start a new chat?</h2>
+      <button type="button" class="icon-btn" data-close aria-label="Close"><i data-icon="x"></i></button>
+    </div>
+    <div class="modal-body">
+      <p class="dialog-copy">Your current conversation stays saved on this drive in the Chats sidebar.</p>
+      <div class="dialog-buttons">
+        <button type="button" data-close class="pill-btn">Cancel</button>
+        <button type="button" id="confirm" class="primary">New chat</button>
+      </div>
+    </div>
+  </dialog>
+
+  <noscript>Turn on JavaScript in your browser to use this offline guide.</noscript>
+</body>
+</html>

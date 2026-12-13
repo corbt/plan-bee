@@ -1,0 +1,198 @@
+{
+  "name": "Plan Bee",
+  "tagline": "Your offline emergency guide",
+  "edition_date": "2026",
+  "location": {
+    "city": "Bellevue",
+    "county": "King County",
+    "state": "Washington",
+    "state_abbr": "WA",
+    "country": "US",
+    "region_label": "Bellevue & King County",
+    "eyebrow": "Bellevue · Washington",
+    "prompt_context": "Bellevue, King County, Washington. Do not assume a specific home address, age, supplies, or household members unless they are explicitly documented in library/household/ or given by the user.",
+    "search_strip_places": [
+      "bellevue",
+      "king county",
+      "washington"
+    ]
+  },
+  "map": {
+    "home_label": "Back to Bellevue",
+    "center": {
+      "lat": 47.6144,
+      "lon": -122.1923,
+      "zoom": 12
+    },
+    "bbox": {
+      "west": -125.0,
+      "south": 41.9,
+      "east": -116.4,
+      "north": 50.6
+    },
+    "region_slug": "pnw",
+    "facilities_overlay": "local-facilities.geojson",
+    "osm_extracts": [
+      {
+        "label": "WA",
+        "url": "https://download.geofabrik.de/north-america/us/washington-latest.osm.pbf"
+      }
+    ],
+    "geonames_countries": [
+      "US",
+      "CA",
+      "MX"
+    ],
+    "geonames_skip": [
+      ["US", "WA"]
+    ]
+  },
+  "contacts": {
+    "sheet_filename": "Emergency-contacts.pdf",
+    "sheet_title": "Bellevue emergency contacts",
+    "emergency_number": "911",
+    "emergency_headline": "Fire, medical emergency or immediate danger",
+    "emergency_note": "Give your exact location first. If you cannot speak, text 911 in King County.",
+    "directory": [
+      {
+        "label": "Washington Poison Center",
+        "phone": "1-800-222-1222",
+        "short_note": "Poisoning and medication mistakes",
+        "note": "Poisoning, medication mistakes and exposures. Available day and night."
+      },
+      {
+        "label": "Puget Sound Energy",
+        "phone": "1-888-225-5773",
+        "short_note": "Power outages and gas emergencies",
+        "note": "Power outage or gas odor. If you smell gas, leave first and call 911 or PSE from safety."
+      },
+      {
+        "label": "Bellevue Utilities",
+        "phone": "425-452-7840",
+        "short_note": "Water, flooding and sewer",
+        "note": "Water main break, flooding, sewer overflow or spill. Answered 24 hours a day."
+      },
+      {
+        "label": "Police non-emergency / NORCOM",
+        "phone": "425-577-5656",
+        "short_note": "Non-emergency dispatch",
+        "note": "For a situation that does not require an immediate emergency response."
+      }
+    ],
+    "hospitals": [
+      {
+        "name": "Overlake Medical Center",
+        "phone": "425-688-5100",
+        "address": "1035 116th Ave NE, Bellevue",
+        "pdf_address": "1035 116th Ave NE, Bellevue   /   Emergency entrance off NE 10th St.",
+        "lat": 47.620967,
+        "lon": -122.186941
+      },
+      {
+        "name": "Swedish Issaquah",
+        "phone": "425-394-0610",
+        "address": "751 NE Blakely Dr, Issaquah",
+        "pdf_address": "751 NE Blakely Dr, Issaquah",
+        "lat": 47.535679,
+        "lon": -122.021731
+      }
+    ],
+    "radio": [
+      {
+        "station": "KIRO",
+        "frequency": "97.3 FM",
+        "band": "FM"
+      },
+      {
+        "station": "KNKX",
+        "frequency": "88.5 FM",
+        "band": "FM"
+      },
+      {
+        "station": "NOAA Weather",
+        "frequency": "162.550 MHz",
+        "band": "NOAA",
+        "note": "NOAA Weather Radio 162.550 MHz (KHB60) requires a separate weather band."
+      }
+    ],
+    "sources_footer": "Sources: City of Bellevue, NORCOM, WA Poison Center, PSE, Overlake, Swedish, WA EMD and NWS. Recheck yearly.",
+    "alert_signup_url": "https://bellevuewa.gov/city-government/departments/fire/emergency-management/alerts-and-notifications",
+    "alert_signup_label": "Sign up for Bellevue and King County alerts"
+  },
+  "examples": [
+    {
+      "icon": "snow",
+      "prompt": "The power’s back. Can I refreeze salmon that still has ice crystals?"
+    },
+    {
+      "icon": "radio",
+      "prompt": "Cell service is down. Which FM stations should I try for local news?"
+    },
+    {
+      "icon": "bucket",
+      "prompt": "The sewer is out and the toilets won’t flush. How do I set up a sanitary bathroom?"
+    }
+  ],
+  "quick_links": [
+    {
+      "label": "Contacts",
+      "icon": "phone",
+      "url": "/files/library/local/Emergency-contacts.pdf"
+    },
+    {
+      "label": "First aid",
+      "icon": "heart",
+      "url": "/files/library/pdf/first-aid-wilderness/IFRC-International-First-Aid-Resuscitation-Education-Guidelines-2020.pdf"
+    },
+    {
+      "label": "Where There Is No Doctor",
+      "icon": "document",
+      "url": "/files/library/pdf/medical/Hesperian-Where-There-Is-No-Doctor-2025.pdf"
+    },
+    {
+      "label": "Power outage",
+      "icon": "bolt",
+      "url": "/files/library/pdf/shelter-heating-energy/RedCross-Power-Outage-Safety-Checklist.pdf"
+    },
+    {
+      "label": "Safe water",
+      "icon": "drop",
+      "url": "/files/library/pdf/water-sanitation/CDC-Make-Water-Safe-During-an-Emergency.pdf"
+    },
+    {
+      "label": "Food safety",
+      "icon": "snow",
+      "url": "/files/library/local/Food-after-a-power-outage.pdf"
+    },
+    {
+      "label": "Nutrition calculator",
+      "icon": "external",
+      "url": "/files/library/nutrition/nutrient-calculator.html"
+    }
+  ],
+  "priority_docs": [
+    "Emergency-contacts.pdf",
+    "Household-Inventory.md",
+    "Food-after-a-power-outage.pdf",
+    "RedCross-Power-Outage-Safety-Checklist.pdf",
+    "CDC-Make-Water-Safe-During-an-Emergency.pdf",
+    "RDPO-Emergency-Toilet-Guidebook-2025.pdf",
+    "Hesperian-Where-There-Is-No-Doctor-2025.pdf"
+  ],
+  "household": {
+    "enabled": false,
+    "prompt_note": ""
+  },
+  "smoke_test": {
+    "place_query": "Bellevue",
+    "expected_hospitals": [
+      "Overlake Medical Center",
+      "Swedish Issaquah"
+    ],
+    "chat_question": "Which local FM frequencies can I try for updates in Bellevue?",
+    "chat_expect": [
+      "97.3",
+      "88.5"
+    ]
+  }
+}

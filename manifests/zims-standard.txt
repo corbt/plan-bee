@@ -1,0 +1,37 @@
+# Standard offline library (~28 GB): Simple English Wikipedia + full core medical, repair, cooking, radio, gardening & survival collections.
+# Fits comfortably on a laptop SSD or a 128 GB USB drive alongside the AI models and regional maps.
+https://lb.download.kiwix.org/zim/wikipedia/wikipedia_en-simple_all_maxi_2026-09.zim.meta4
+https://lb.download.kiwix.org/zim/other/mdwiki_en_all_maxi_2025-11.zim.meta4
+https://lb.download.kiwix.org/zim/wikipedia/wikipedia_en_medicine_maxi_2026-10.zim.meta4
+https://lb.download.kiwix.org/zim/zimit/medlineplus.gov_en_all_2025-01.zim.meta4
+https://lb.download.kiwix.org/zim/zimit/nhs.uk_en_medicines_2026-09b.zim.meta4
+https://lb.download.kiwix.org/zim/zimit/wwwnc.cdc.gov_en_all_2024-11.zim.meta4
+https://lb.download.kiwix.org/zim/videos/quickguidesformedicine_en_all_2026-06.zim.meta4
+https://lb.download.kiwix.org/zim/libretexts/libretexts.org_en_med_2025-01.zim.meta4
+https://lb.download.kiwix.org/zim/other/zimgit-medicine_en_2024-08.zim.meta4
+https://lb.download.kiwix.org/zim/other/zimgit-water_en_2024-08.zim.meta4
+https://lb.download.kiwix.org/zim/other/zimgit-food-preparation_en_2025-04.zim.meta4
+https://lb.download.kiwix.org/zim/other/zimgit-post-disaster_en_2024-05.zim.meta4
+https://lb.download.kiwix.org/zim/other/zimgit-knots_en_2024-08.zim.meta4
+https://lb.download.kiwix.org/zim/zimit/ready.gov_en_all_2026-10.zim.meta4
+https://lb.download.kiwix.org/zim/ifixit/ifixit_en_all_2025-12.zim.meta4
+https://lb.download.kiwix.org/zim/other/appropedia_en_all_maxi_2026-02.zim.meta4
+https://lb.download.kiwix.org/zim/other/energypedia_en_all_maxi_2026-06.zim.meta4
+https://lb.download.kiwix.org/zim/zimit/cd3wdproject.org_en_all_2026-11.zim.meta4
+https://lb.download.kiwix.org/zim/wikibooks/wikibooks_en_all_maxi_2026-10.zim.meta4
+https://lb.download.kiwix.org/zim/stack_exchange/medicalsciences.stackexchange.com_en_all_2026-10.zim.meta4
+https://lb.download.kiwix.org/zim/stack_exchange/cooking.stackexchange.com_en_all_2026-10.zim.meta4
+https://lb.download.kiwix.org/zim/stack_exchange/outdoors.stackexchange.com_en_all_2026-10.zim.meta4
+https://lb.download.kiwix.org/zim/stack_exchange/diy.stackexchange.com_en_all_2026-10.zim.meta4
+https://lb.download.kiwix.org/zim/stack_exchange/gardening.stackexchange.com_en_all_2026-10.zim.meta4
+https://lb.download.kiwix.org/zim/stack_exchange/ham.stackexchange.com_en_all_2026-10.zim.meta4
+https://lb.download.kiwix.org/zim/stack_exchange/sustainability.stackexchange.com_en_all_2026-10.zim.meta4
+https://lb.download.kiwix.org/zim/zimit/based.cooking_en_all_2026-11.zim.meta4
+https://lb.download.kiwix.org/zim/zimit/foss.cooking_en_all_2026-11.zim.meta4
+https://lb.download.kiwix.org/zim/zimit/publicdomainrecipes.com_en_all_2026-11.zim.meta4
+https://lb.download.kiwix.org/zim/other/usda-2015_en_2025-04.zim.meta4
+https://lb.download.kiwix.org/zim/other/gardenology.org_en_all_2026-09.zim.meta4
+https://lb.download.kiwix.org/zim/wikipedia/wikipedia_en_knots_maxi_2026-10.zim.meta4
+https://lb.download.kiwix.org/zim/other/scoutwiki.org_en_all_maxi_2026-10.zim.meta4
+https://lb.download.kiwix.org/zim/other/wikivet.net_en_all_maxi_2026-07a.zim.meta4
+https://lb.download.kiwix.org/zim/wikivoyage/wikivoyage_en_all_maxi_2026-09.zim.meta4

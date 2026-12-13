@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Plan Bee · Offline maps</title>
+<link rel="stylesheet" href="lib/maplibre-gl.css">
+<link rel="stylesheet" href="app.css">
+<script src="lib/basemaps.js"></script>
+<script src="lib/maplibre-contour.min.js"></script>
+</head>
+<body>
+<div id="map"></div>
+
+<div id="panel" class="noprint">
+  <div id="searchbox">
+    <div class="search-field">
+      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M17 10a7 7 0 1 1-14 0 7 7 0 1 1 14 0Zm-2 5 6 6"/></svg>
+      <input id="q" type="search" placeholder="Search places, streets, addresses…" autocomplete="off" aria-label="Search the offline map">
+    </div>
+    <button id="menu-btn" type="button" title="Layers and options" aria-label="Layers and options" aria-expanded="false">
+      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 9 5-9 5-9-5 9-5Zm-9 9 9 5 9-5M3 16l9 5 9-5"/></svg>
+    </button>
+  </div>
+  <div id="results"></div>
+  <div id="layers" hidden>
+    <div class="layer-section">
+      <h3>Map style</h3>
+      <div class="style-choices" role="radiogroup" aria-label="Map style">
+        <label class="seg"><input type="radio" name="flavor" value="light" checked><span>Light</span></label>
+        <label class="seg"><input type="radio" name="flavor" value="dark"><span>Dark</span></label>
+        <label class="seg"><input type="radio" name="flavor" value="grayscale"><span>Print</span></label>
+      </div>
+    </div>
+    <div class="layer-section">
+      <h3>Terrain</h3>
+      <label class="check-row"><input type="checkbox" id="hillshade" checked><span>Hillshade (shaded relief)</span></label>
+      <label class="check-row"><input type="checkbox" id="contours"><span>Contour lines (feet)</span></label>
+    </div>
+    <div class="layer-section">
+      <h3>Local places</h3>
+      <p class="small">These maps cannot show closures, open shelters, or live conditions.</p>
+      <div id="overlay-list"><em>Loading…</em></div>
+    </div>
+    <div class="layer-section">
+      <h3>Tools</h3>
+      <div class="tool-buttons">
+        <button id="home-btn" type="button">Reset view</button>
+        <button id="print-btn" type="button">Print view</button>
+      </div>
+      <p class="small">Click anywhere on the map to measure coordinates, elevation, and distance from the previous point.</p>
+      <p class="small">Map data © OpenStreetMap contributors (ODbL), Protomaps basemap; terrain © Mapterhorn. Runs fully offline.</p>
+    </div>
+  </div>
+</div>
+
+<div id="info" class="noprint" hidden></div>
+<div id="legend"></div>
+<div id="print-title" class="printonly"></div>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>

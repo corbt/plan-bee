@@ -1,0 +1,13 @@
+# Minimal offline library (~10 GB): Simple English Wikipedia + essential medical, water, food & post-disaster guides.
+# Pass --latest to scripts/download_zims.py to automatically resolve the newest date from Kiwix.
+https://lb.download.kiwix.org/zim/wikipedia/wikipedia_en-simple_all_maxi_2026-09.zim.meta4
+https://lb.download.kiwix.org/zim/other/mdwiki_en_all_maxi_2025-11.zim.meta4
+https://lb.download.kiwix.org/zim/wikipedia/wikipedia_en_medicine_maxi_2026-10.zim.meta4
+https://lb.download.kiwix.org/zim/zimit/medlineplus.gov_en_all_2025-01.zim.meta4
+https://lb.download.kiwix.org/zim/zimit/nhs.uk_en_medicines_2026-09b.zim.meta4
+https://lb.download.kiwix.org/zim/zimit/ready.gov_en_all_2026-10.zim.meta4
+https://lb.download.kiwix.org/zim/other/zimgit-medicine_en_2024-08.zim.meta4
+https://lb.download.kiwix.org/zim/other/zimgit-water_en_2024-08.zim.meta4
+https://lb.download.kiwix.org/zim/other/zimgit-food-preparation_en_2025-04.zim.meta4
+https://lb.download.kiwix.org/zim/other/zimgit-post-disaster_en_2024-05.zim.meta4
+https://lb.download.kiwix.org/zim/other/zimgit-knots_en_2024-08.zim.meta4

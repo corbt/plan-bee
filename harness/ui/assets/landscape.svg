@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="130" viewBox="0 0 340 130">
+  <title>Lake and mountain in morning light</title>
+  <defs>
+    <path id="pine" d="M0 0l-1.6 12-4.1 7.1 3.2-1.3-4.2 9.2 4.4-2.1-3.9 9.7-3 3.3 5.6-1.9-6 10.2-2.3 2.4 6.9-2.1-3.3 6.7-6 6.7 7-1.8-3.2 6.2-5.6 6.8 10.4-3.7-4.5 7.9-6.6 5.9 14.7-3.2-.3 13.1h4.8L2 78l13.5 3-8.4-11.2 8.7 1-6.1-7.3-3.1-6.6 7.9 2.3-6.4-7.2-3.9-6.7 6.6 2.6-4.5-6.6-2.8-6 6.3 1.7-4.5-6.5-2.7-7 4.6 2.4-5-10.5 3.1 1.7L1.5 10Z"/>
+    <path id="fir" d="M0 0l-2 15-3.6 8.2 3-1.2-5 10 4-1.2-2.3 5.8-5 8.1 6-2.3-7.5 13 6.5-1.5-6.6 11.2-2.5 2.8 10-2.5L-10 75l-5.5 6 13.6-3.5-.4 11h4l-.1-11L16 81 5 65l10 2L5.5 53 13 55 4 41l5.5 1.5-7-13 5 2L3 20l2.5 1.2L2 14Z"/>
+  </defs>
+  <circle cx="210" cy="46" r="31" fill="#e9ae61"/>
+  <g fill="#f6cc8c">
+    <path d="M243 23h34l-8 .95h-30ZM246 27h16l-3 1h-14ZM150 12h40l-6 1h-42ZM159 16h14l-4 1h-12Z"/>
+  </g>
+  <path fill="#b8ccc5" d="M33 82l36-18 6 1 17-8 5 2 9-4 22 2 47-9 13-7 15 9 8-1 6 3 9-4 11 5 5-2 12 7 3-1 29 14 16 16z"/>
+  <path fill="#7fa39f" d="M58 86l32-15 13-8 6-7 11-5 10-10 10-5 5-8 8-3 5-5 12 1 6 5 5 1 8 11 6 3 4 6 12 5 13 12 27 18z"/>
+  <path fill="#fdf9ed" d="M79 76l24-13 6-7 11-5 10-10 10-5 5-8 8-3 5-5 12 1 6 5 5 1 8 11 6 3 4 6 12 5 10 10-13-6-6-4-6-1-9-9 4 9-9-9-7-3-8-12 2 10 10 15-14-11 4 9-7-8-2-12-3 10-7 8 2-6-4 3 8-17-14 14-7 2-9 10-8 5 7-10-17 13-6 3 2-4Z"/>
+  <path fill="#457579" d="M83 79l28-13 4-5 6-1 8-5-4 6 6-2 14-15-4 10 6-4 3 2 9-9-5 13-16 15-11 3 11-12-7 5-4-1-11 9-9 4Zm61-7 13-11 4-11 3 4 5 10 10 6-5-10 12 7-13-18 16 10-1-5 21 13 24 16-77-2z"/>
+  <path fill="#adc2af" d="M62 60l42 4 24 13 36 5 34-10 27-11 25 4 22 8v19H58z"/>
+  <path fill="#629184" d="M51 66l15-1 28 6 11 4 12-1 16 6 24 1 29-6 28-3 22-9 17 1 32 13 4 18H46z"/>
+  <path fill="#32695f" d="M36 71l15-4 36 9 24 1 13 6 17 2 23 1 15-5 28-4 28-7 10-3 28 1 33 25H29z"/>
+  <g fill="#30665c">
+    <use href="#fir" transform="translate(57 41) scale(.38)"/><use href="#pine" transform="translate(62 56) scale(.22)"/><use href="#fir" transform="translate(69 46) scale(.34)"/><use href="#fir" transform="translate(76 56) scale(.25)"/><use href="#pine" transform="translate(82 52) scale(.3)"/><use href="#fir" transform="translate(87 60) scale(.22)"/><use href="#pine" transform="translate(95 59) scale(.25)"/><use href="#fir" transform="translate(101 64) scale(.19)"/><use href="#fir" transform="translate(110 62) scale(.23)"/><use href="#pine" transform="translate(114 67) scale(.19)"/><use href="#pine" transform="translate(121 74) scale(.14)"/>
+    <use href="#pine" transform="translate(208 68) scale(.15)"/><use href="#fir" transform="translate(214 62) scale(.2)"/><use href="#pine" transform="translate(219 63) scale(.2)"/><use href="#fir" transform="translate(224 55) scale(.26)"/><use href="#fir" transform="translate(229 60) scale(.16)"/><use href="#pine" transform="translate(235 48) scale(.31)"/><use href="#pine" transform="translate(242 55) scale(.2)"/><use href="#fir" transform="translate(249 49) scale(.31)"/><use href="#fir" transform="translate(259 38) scale(.42)"/><use href="#fir" transform="translate(265 46) scale(.35)"/>
+  </g>
+  <path fill="#dae6dc" d="M19 93h303l-54 6 21 1-51 3 16 3-42 4 6 2-58 5-71-7 14-1-61-6 24-5z"/>
+  <path fill="#88b8ae" d="M52 95h98l-31 2 17 1-35 1 25 4-19 2-53-3 20-2zm232-1h-74l24 2-29 3h37l-4 2-40 2 25 1-4 1 49-4-16-4zm-90 16-55-2-32 1 37 2z"/>
+  <path fill="#164e43" d="M11 94l15-7 22-6 28-2 17 3 13 5 24 2 21 5zM183 94l21-4 18-5 16 2 18-6 17-4 28 5 20 3 9 9z"/>
+  <g fill="#17493f">
+    <use href="#fir" transform="translate(25 49) scale(.49)"/><use href="#pine" transform="translate(38 21) scale(.78)"/><use href="#fir" transform="translate(50 39) scale(.59)"/><use href="#pine" transform="translate(68 64) scale(.33)"/><use href="#pine" transform="translate(56 68) scale(.32)"/><use href="#fir" transform="translate(81 57) scale(.42)"/><use href="#fir" transform="translate(91 75) scale(.2)"/><use href="#fir" transform="translate(103 73) scale(.23)"/>
+    <use href="#fir" transform="translate(236 72) scale(.23)"/><use href="#fir" transform="translate(248 62) scale(.34)"/><use href="#pine" transform="translate(257 67) scale(.23)"/><use href="#pine" transform="translate(271 48) scale(.47)"/><use href="#fir" transform="translate(283 30) scale(.69)"/><use href="#pine" transform="translate(301 23) scale(.78)"/><use href="#fir" transform="translate(313 53) scale(.45)"/><use href="#pine" transform="translate(319 70) scale(.24)"/>
+  </g>
+  <path fill="#497e72" d="M37 97h71l-35 2 12 2H62Zm45 8h27l-5 1H91Zm151-5 23-3h48l-40 3zm-10 5h32l-37 2zm-103 9h42l-9 1h-16zm49-2h37l-15 1h-14z"/>
+  <path fill="#e9ae61" d="M150 95h40l-25 2H144Zm-5 6h53l-6 1h-51zm28 4h39l-15 1h-32Zm-15 5h24l-3 1h-25z"/>
+  <path fill="none" stroke="#295c54" stroke-width="1.9" stroke-linecap="round" d="M82 27q6-.1 9 4 1-6 8-8m7-10q4 0 6 3 2-4 6-4m-11 22q4-1 6 2 1-4 5-4"/>
+</svg>
