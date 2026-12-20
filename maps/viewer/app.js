@@ -15,7 +15,8 @@ try {
 const qs = new URLSearchParams(location.search);
 const PRINT = qs.get('print');          // ?print=Title  -> clean layout for PDF export
 const SHOW = qs.get('show') ? new Set(qs.get('show').split(',')) : null; // overlay types to show
-const esc = (t) => String(t).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const esc = (t) => String(t).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const formatType = (t) => String(t ?? '').replace(/_/g, ' ');
 if (PRINT) { document.body.classList.add('printmode'); $('print-title').innerHTML = esc(PRINT) + (qs.get('sub') ? `<small>${esc(qs.get('sub'))}</small>` : ''); }
 if (qs.get('contours') === '1') $('contours').checked = true;
 if (qs.get('hillshade') === '0') $('hillshade').checked = false;
@@ -121,9 +122,9 @@ const PALETTE = {
   drinking_water: '#00bfff', walking_corridor: '#e6007e', walk_route_A: '#d7191c', walk_route_B: '#7b3294', walk_route_C: '#008837', water_tap: '#0080ff', water_utility: '#004d99', spring: '#00ced1',
 };
 const FALLBACK = ['#e41a1c', '#377eb8', '#4daf4a', '#984ea3', '#ff7f00', '#a65628', '#f781bf', '#999999'];
-const overlays = {}; // file -> {data, types:Set, enabled, hidden:Set}
+const overlays = Object.create(null); // file -> {data, types:string[], enabled, hidden:Set}
 
-function colorFor(t, i) { return PALETTE[t] || FALLBACK[i % FALLBACK.length]; }
+function colorFor(t, i) { return Object.hasOwn(PALETTE, t) ? PALETTE[t] : FALLBACK[i % FALLBACK.length]; }
 
 async function loadOverlays() {
   const files = await (await fetch('/api/overlays')).json();
@@ -131,8 +132,13 @@ async function loadOverlays() {
   list.innerHTML = files.length ? '' : '<em>No overlays found.</em>';
   for (const f of files) {
     const data = await (await fetch('/overlays/' + encodeURIComponent(f))).json();
-    const counts = {};
-    for (const ft of data.features) { const t = ft.properties.type || ft.properties.kind || 'other'; ft.properties._t = t; counts[t] = (counts[t] || 0) + 1; }
+    const counts = Object.create(null);
+    for (const ft of data.features || []) {
+      const props = (ft.properties && typeof ft.properties === 'object') ? ft.properties : (ft.properties = {});
+      const t = String(props.type || props.kind || 'other');
+      props._t = t;
+      counts[t] = (counts[t] || 0) + 1;
+    }
     const types = Object.keys(counts).sort((a, b) => counts[b] - counts[a]);
     const defaultOn = SHOW ? types.some((t) => SHOW.has(t)) : /facilit/i.test(f);
     const hidden = SHOW ? new Set(types.filter((t) => !SHOW.has(t)))
@@ -143,16 +149,32 @@ async function loadOverlays() {
     const title = rawTitle
       .replace(/^wa or id /i, 'WA / OR / ID ')
       .replace(/^\w/, (c) => c.toUpperCase());
-    div.innerHTML = `<label><input type="checkbox" ${defaultOn ? 'checked' : ''}> <b>${esc(title)}</b> <span class="small">(${data.features.length})</span></label><div class="ov-types"></div>`;
-    const cb = div.querySelector('input');
+    const headerLabel = document.createElement('label');
+    const cb = document.createElement('input');
+    cb.type = 'checkbox';
+    cb.checked = defaultOn;
     cb.onchange = () => { overlays[f].enabled = cb.checked; applyOverlay(f); };
-    const tdiv = div.querySelector('.ov-types');
+    const titleEl = document.createElement('b');
+    titleEl.textContent = title;
+    const countEl = document.createElement('span');
+    countEl.className = 'small';
+    countEl.textContent = `(${(data.features || []).length})`;
+    headerLabel.append(cb, ' ', titleEl, ' ', countEl);
+    const tdiv = document.createElement('div');
+    tdiv.className = 'ov-types';
     types.forEach((t, i) => {
       const l = document.createElement('label');
-      l.innerHTML = `<input type="checkbox" ${overlays[f].hidden.has(t) ? '' : 'checked'}> <span class="swatch" style="background:${colorFor(t, i)}"></span>${t.replace(/_/g, ' ')} (${counts[t]})`;
-      l.querySelector('input').onchange = (e) => { e.target.checked ? overlays[f].hidden.delete(t) : overlays[f].hidden.add(t); applyOverlay(f); };
+      const typeCb = document.createElement('input');
+      typeCb.type = 'checkbox';
+      typeCb.checked = !overlays[f].hidden.has(t);
+      typeCb.onchange = (e) => { e.target.checked ? overlays[f].hidden.delete(t) : overlays[f].hidden.add(t); applyOverlay(f); };
+      const swatch = document.createElement('span');
+      swatch.className = 'swatch';
+      swatch.style.background = colorFor(t, i);
+      l.append(typeCb, ' ', swatch, `${formatType(t)} (${counts[t]})`);
       tdiv.appendChild(l);
     });
+    div.append(headerLabel, tdiv);
     list.appendChild(div);
     addOverlayLayers(f);
   }
@@ -166,29 +188,46 @@ function addOverlayLayers(f) {
   const match = ['match', ['get', '_t']];
   o.types.forEach((t, i) => match.push(t, colorFor(t, i)));
   match.push('#888');
+  const colorExpr = o.types.length ? match : '#888';
   map.addLayer({ id: 'ov-' + f + '-line', type: 'line', source: 'ov-' + f,
     filter: ['==', ['geometry-type'], 'LineString'],
-    paint: { 'line-color': match, 'line-width': ['interpolate', ['linear'], ['zoom'], 8, 3, 14, 6], 'line-opacity': 0.75 } });
+    paint: { 'line-color': colorExpr, 'line-width': ['interpolate', ['linear'], ['zoom'], 8, 3, 14, 6], 'line-opacity': 0.75 } });
   map.addLayer({ id: 'ov-' + f, type: 'circle', source: 'ov-' + f, filter: ['==', ['geometry-type'], 'Point'],
     paint: { 'circle-radius': ['interpolate', ['linear'], ['zoom'], 8, 3, 12, 6, 16, 9],
-      'circle-color': match, 'circle-stroke-color': '#fff', 'circle-stroke-width': 1.5 } });
+      'circle-color': colorExpr, 'circle-stroke-color': '#fff', 'circle-stroke-width': 1.5 } });
   map.addLayer({ id: 'ov-' + f + '-label', type: 'symbol', source: 'ov-' + f, minzoom: 12,
     layout: { 'text-field': ['get', 'name'], 'text-font': ['Noto Sans Medium'], 'text-size': 11,
       'text-offset': [0, 1.1], 'text-anchor': 'top', 'text-optional': true },
     paint: { 'text-color': '#222', 'text-halo-color': '#fff', 'text-halo-width': 1.5 } });
   map.on('click', 'ov-' + f + '-line', (e) => {
-    const p = e.features[0].properties;
-    new maplibregl.Popup().setLngLat(e.lngLat).setHTML(`<b>${esc(p.name || '')}</b>${p.note ? '<br>' + esc(p.note) : ''}`).addTo(map);
+    const p = e.features[0].properties || {};
+    const frag = document.createDocumentFragment();
+    const nameEl = document.createElement('b');
+    nameEl.textContent = String(p.name || '');
+    frag.append(nameEl);
+    if (p.note) frag.append(document.createElement('br'), String(p.note));
+    new maplibregl.Popup().setLngLat(e.lngLat).setDOMContent(frag).addTo(map);
     e.preventDefault();
   });
   map.on('click', 'ov-' + f, (e) => {
-    const p = e.features[0].properties;
-    const [x,y] = e.features[0].geometry.coordinates;
+    const p = e.features[0].properties || {};
+    const [x, y] = e.features[0].geometry.coordinates;
     selectPlace(x, y, p.name);
     const skip = new Set(['_t', 'name', 'type', 'lat', 'lon']);
-    let html = `<b>${esc(p.name || '(unnamed)')}</b><br><i>${(p.type || '').replace(/_/g, ' ')}</i>`;
-    for (const [k, v] of Object.entries(p)) if (!skip.has(k) && v !== '' && v != null) html += `<br><b>${esc(k)}:</b> ${esc(v)}`;
-    new maplibregl.Popup().setLngLat(e.lngLat).setHTML(html).addTo(map);
+    const frag = document.createDocumentFragment();
+    const nameEl = document.createElement('b');
+    nameEl.textContent = String(p.name || '(unnamed)');
+    const typeEl = document.createElement('i');
+    typeEl.textContent = formatType(p.type || '');
+    frag.append(nameEl, document.createElement('br'), typeEl);
+    for (const [k, v] of Object.entries(p)) {
+      if (!skip.has(k) && v !== '' && v != null) {
+        const keyEl = document.createElement('b');
+        keyEl.textContent = `${k}:`;
+        frag.append(document.createElement('br'), keyEl, ` ${v}`);
+      }
+    }
+    new maplibregl.Popup().setLngLat(e.lngLat).setDOMContent(frag).addTo(map);
     e.preventDefault();
   });
   map.on('mouseenter', 'ov-' + f, () => (map.getCanvas().style.cursor = 'pointer'));
@@ -211,12 +250,22 @@ function applyOverlay(f) {
 }
 
 function updateLegend() {
-  const items = [], seenT = new Set();
+  const nodes = [], seenT = new Set();
   for (const o of Object.values(overlays)) {
     if (!o.enabled) continue;
-    o.types.forEach((t, i) => { if (!o.hidden.has(t) && !seenT.has(t)) { seenT.add(t); items.push(`<div><span class="swatch" style="background:${colorFor(t, i)}"></span>${t.replace(/_/g, ' ')}</div>`); } });
+    o.types.forEach((t, i) => {
+      if (!o.hidden.has(t) && !seenT.has(t) && nodes.length < 18) {
+        seenT.add(t);
+        const row = document.createElement('div');
+        const swatch = document.createElement('span');
+        swatch.className = 'swatch';
+        swatch.style.background = colorFor(t, i);
+        row.append(swatch, formatType(t));
+        nodes.push(row);
+      }
+    });
   }
-  $('legend').innerHTML = items.slice(0, 18).join('');
+  $('legend').replaceChildren(...nodes);
 }
 
 map.on('load', loadOverlays);
